@@ -1,0 +1,8 @@
+#!/bin/sh
+# Scans staged changes for secrets before each commit.
+# Enable once per clone: git config core.hooksPath .githooks
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "Warning: gitleaks is not installed (brew install gitleaks); secrets were not checked." >&2
+  exit 0
+fi
+exec gitleaks git --pre-commit --staged --redact --no-banner

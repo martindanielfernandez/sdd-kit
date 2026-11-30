@@ -1,0 +1,9 @@
+{
+  "name": "sdd-kit",
+  "version": "0.1.0",
+  "description": "Stack-agnostic spec-driven development process: asks for what each stage needs, pulls context from Google Drive, plans before coding, reviews before merging, and keeps code on GitHub.",
+  "author": {
+    "name": "mdfernandez2211",
+    "url": "https://github.com/mdfernandez2211"
+  }
+}

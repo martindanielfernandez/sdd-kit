@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sdd-kit",
+  "description": "Spec-driven development process for any stack.",
+  "owner": {
+    "name": "mdfernandez2211",
+    "url": "https://github.com/mdfernandez2211"
+  },
+  "plugins": [
+    {
+      "name": "sdd-kit",
+      "description": "Guides each stage (context, PRD, RFC, backlog, plan, build, review) and gates merges behind a review.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
