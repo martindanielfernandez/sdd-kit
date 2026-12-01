@@ -7,7 +7,7 @@ It has no stack or domain rules. Those belong to each project's `CLAUDE.md`, and
 ## Install
 
 ```
-/plugin marketplace add mdfernandez2211/sdd-kit
+/plugin marketplace add martindanielfernandez/sdd-kit
 /plugin install sdd-kit@sdd-kit
 ```
 
